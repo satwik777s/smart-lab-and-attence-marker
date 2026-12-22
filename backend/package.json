@@ -1,0 +1,25 @@
+{
+  "name": "smart-lab-tracker-backend",
+  "version": "1.0.0",
+  "description": "Backend REST API for Smart Lab Attendance & Marks Tracker using Node.js, Express, and MongoDB (Mongoose)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "attendance",
+    "lab-tracker",
+    "express",
+    "mongoose",
+    "mongodb"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}
